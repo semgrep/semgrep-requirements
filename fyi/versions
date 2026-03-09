@@ -2,33 +2,25 @@ File: semgrep-grammars/src/tree-sitter-requirements/LICENSE
 Git repo name: tree-sitter-requirements
 Latest commit in repo: 728910099ddea7f1f94ea95a35a70d1ea76a1639
 Last change in file:
-  commit 728910099ddea7f1f94ea95a35a70d1ea76a1639
-  Author: Gabriel Linder <linder.gabriel@gmail.com>
-  Date:   Mon Mar 3 10:39:43 2025 +0100
+  commit 5bd93f5534cb53b29dbaf9a8598a51f272b15d9d
+  Author: ObserverOfTime <chronobserver@disroot.org>
+  Date:   Mon Jul 24 12:32:54 2023 +0300
   
-      docs: mark zed as supported
-      
-      Extension repo: https://github.com/dargor/zed-python-requirements
-      
-      Signed-off-by: Gabriel Linder <linder.gabriel@gmail.com>
+      Initial commit
 ---
 File: semgrep-grammars/src/tree-sitter-requirements/grammar.js
 Git repo name: tree-sitter-requirements
 Latest commit in repo: 728910099ddea7f1f94ea95a35a70d1ea76a1639
 Last change in file:
-  commit 728910099ddea7f1f94ea95a35a70d1ea76a1639
-  Author: Gabriel Linder <linder.gabriel@gmail.com>
-  Date:   Mon Mar 3 10:39:43 2025 +0100
+  commit 360c6a6b31076a482663806f7a8241de9cad6b4e
+  Author: ObserverOfTime <chronobserver@disroot.org>
+  Date:   Mon May 20 14:03:46 2024 +0300
   
-      docs: mark zed as supported
-      
-      Extension repo: https://github.com/dargor/zed-python-requirements
-      
-      Signed-off-by: Gabriel Linder <linder.gabriel@gmail.com>
+      feat!: update bindings & regenerate
 ---
 File: semgrep-grammars/src/semgrep-requirements/grammar.js
 Git repo name: ocaml-tree-sitter-semgrep
-Latest commit in repo: c0f7e6ec0a1db1a1d53fa248b3de7de4cfbec152
+Latest commit in repo: c869123493a655eeb61c380361f27b036fd71dc1
 Last change in file:
   commit 70d852c222150bd23556b46463f9a5fe77f07cc0
   Author: Brandon Wu <49291449+brandonspark@users.noreply.github.com>
